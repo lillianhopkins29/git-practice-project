@@ -1,6 +1,10 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #f2f2f2;
+    h3 {
+  background-color: #f0f7ff; /* Changes the background color */
+  border: 2px solid #0056b3;  /* Adds a solid colored border */
+  padding: 10px;              /* Adds space inside the border */
+}
     text-align: center;
     padding: 40px;
 }
