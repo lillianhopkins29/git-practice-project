@@ -1,0 +1,4 @@
+about.txt
+My name is Lillian Hopkins.
+I am learning how to use Git for version control
+and GitHub for hosting and sharing my projects.
